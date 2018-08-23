@@ -1,0 +1,447 @@
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel1: all off/none, analog, squelch=1, tot=60s, power=high, rx=400.0
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 31 00  |C.h.a.n.n.e.l.1.|
+00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
+
+65 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |e...$...........|    Channel2: analog, Bandwidth = 20kHz
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 32 00  |C.h.a.n.n.e.l.2.|
+00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
+
+69 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |i...$...........|    Channel3: Bandwidth = 25kHz
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 33 00  |C.h.a.n.n.e.l.3.|
+00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
+
+61 14 00 e0 24 c0 00 00  04 00 00 01 00 00 00 01  |a...$...........|    Channel4: Scan List = ScanList1
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 34 00  |C.h.a.n.n.e.l.4.|
+00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
+
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 09  |a...$...........|    Channel5: Squelch = 9
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 35 00  |C.h.a.n.n.e.l.5.|
+00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
+
+61 14 00 e1 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel6: RX Ref Frequency = Medium
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 36 00  |C.h.a.n.n.e.l.6.|
+00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
+
+61 14 00 e2 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel7: RX Ref Frequency = High
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 37 00  |C.h.a.n.n.e.l.7.|
+00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
+
+61 14 00 e0 25 c0 00 00  04 00 00 00 00 00 00 01  |a...%...........|    Channel8: TX Ref Frequency = Medium
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 38 00  |C.h.a.n.n.e.l.8.|
+00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
+
+61 14 00 e0 26 c0 00 00  04 00 00 00 00 00 00 01  |a...&...........|    Channel9: TX Ref Frequency = High
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 39 00  |C.h.a.n.n.e.l.9.|
+00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
+
+61 14 00 e0 24 c0 00 00  25 00 00 00 00 00 00 01  |a...$...%.......|    Channel10: TOT = 55s
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 31 00  |C.h.a.n.n.e.l.1.|
+30 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |0...............|
+
+61 14 00 e0 24 c0 00 00  04 ff 00 00 00 00 00 01  |a...$...........|    Channel11: TOT Rekey Delay = 255s
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 31 00  |C.h.a.n.n.e.l.1.|
+31 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |1...............|
+
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel12: Power = Middle
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 fe ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 31 00  |C.h.a.n.n.e.l.1.|
+32 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |2...............|
+
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel13: Power = Low
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 fc ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 31 00  |C.h.a.n.n.e.l.1.|
+33 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |3...............|
+
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel14: RX frequency = 401.23456
+56 34 12 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |V4.@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 31 00  |C.h.a.n.n.e.l.1.|
+34 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |4...............|
+
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel15: TX frequency = 401.23456
+00 00 00 40 56 34 12 40  ff ff ff ff 00 00 ff ff  |...@V4.@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 31 00  |C.h.a.n.n.e.l.1.|
+35 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |5...............|
+
+61 14 00 e0 64 c0 00 00  04 00 00 00 00 00 00 01  |a...d...........|    Channel16: Admit Criteria = Channel Free
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 31 00  |C.h.a.n.n.e.l.1.|
+36 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |6...............|
+
+61 14 00 e0 a4 c0 00 00  04 00 00 00 00 00 00 01  |a...............|    Channel17: Admit Criteria = Correct CTCSS/CDCSS
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 31 00  |C.h.a.n.n.e.l.1.|
+37 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |7...............|
+
+71 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |q...$...........|    Channel18: Auto Scan = Enable
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 31 00  |C.h.a.n.n.e.l.1.|
+38 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |8...............|
+
+61 16 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel19: Rx Only = Enable
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 31 00  |C.h.a.n.n.e.l.1.|
+39 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |9...............|
+
+e1 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |....$...........|    Channel20: Lone Worker = Enable
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 32 00  |C.h.a.n.n.e.l.2.|
+30 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |0...............|
+
+61 14 00 e0 34 c0 00 00  04 00 00 00 00 00 00 01  |a...4...........|    Channel21: VOX = Enable
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 32 00  |C.h.a.n.n.e.l.2.|
+31 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |1...............|
+
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel22: CTCSS/DCS Dec = 69.3
+00 00 00 40 00 00 00 40  93 06 ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 32 00  |C.h.a.n.n.e.l.2.|
+32 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |2...............|
+
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel23: CTCSS/DCS Dec = D023N
+00 00 00 40 00 00 00 40  23 80 ff ff 00 00 ff ff  |...@...@#.......|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 32 00  |C.h.a.n.n.e.l.2.|
+33 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |3...............|
+
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel24: CTCSS/DCS Dec = D754I
+00 00 00 40 00 00 00 40  54 c7 ff ff 00 00 ff ff  |...@...@T.......|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 32 00  |C.h.a.n.n.e.l.2.|
+34 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |4...............|
+
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel25: Rx Signaling System = DTMF-4
+00 00 00 40 00 00 00 40  ff ff ff ff 04 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 32 00  |C.h.a.n.n.e.l.2.|
+35 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |5...............|
+
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel26: CTCSS/DCS Enc = 69.3
+00 00 00 40 00 00 00 40  ff ff 93 06 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 32 00  |C.h.a.n.n.e.l.2.|
+36 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |6...............|
+
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel27: CTCSS/DCS Enc = D023N
+00 00 00 40 00 00 00 40  ff ff 23 80 00 00 ff ff  |...@...@..#.....|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 32 00  |C.h.a.n.n.e.l.2.|
+37 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |7...............|
+
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel28: CTCSS/DCS Enc = D754I
+00 00 00 40 00 00 00 40  ff ff 54 c7 00 00 ff ff  |...@...@..T.....|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 32 00  |C.h.a.n.n.e.l.2.|
+38 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |8...............|
+
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel29: Tx Signaling System = DTMF-4
+00 00 00 40 00 00 00 40  ff ff ff ff 00 04 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 32 00  |C.h.a.n.n.e.l.2.|
+39 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |9...............|
+
+61 14 00 e0 24 00 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Channel30: Non-QT/DQT Turn-off Freq = 259.2Hz
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 33 00  |C.h.a.n.n.e.l.3.|
+30 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |0...............|
+
+61 14 00 e0 24 40 00 00  04 00 00 00 00 00 00 01  |a...$@..........|    Channel31: Non-QT/DQT Turn-off Freq = 55.2Hz
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 33 00  |C.h.a.n.n.e.l.3.|
+31 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |1...............|
+
+61 14 00 60 24 c0 00 00  04 00 00 00 00 00 00 01  |a..`$...........|    Channel32: Display PTT ID = Enable
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 33 00  |C.h.a.n.n.e.l.3.|
+32 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |2...............|
+
+62 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |b...$...........|    Channel33: all off/none, digital, squelch=1, tot=60s, power=high, rx=400.0, color code=1, repeater slot=1
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 33 00  |C.h.a.n.n.e.l.3.|
+33 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |3...............|
+
+62 14 40 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |b.@.$...........|    Channel34: Private Call Confirmed = Enable
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 33 00  |C.h.a.n.n.e.l.3.|
+34 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |4...............|
+
+62 14 00 e8 24 c0 00 00  04 00 00 00 00 00 00 01  |b...$...........|    Channel35: Emergency Alarm Ack = Enable
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 33 00  |C.h.a.n.n.e.l.3.|
+35 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |5...............|
+
+62 14 80 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |b...$...........|    Channel36: Data Call Confirmed = Enable
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 33 00  |C.h.a.n.n.e.l.3.|
+36 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |6...............|
+
+62 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |b...$...........|    Channel37: DCDM Switch = Enable, Leader/MS = MS
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff f7  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 33 00  |C.h.a.n.n.e.l.3.|
+37 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |7...............|
+
+62 14 00 e0 24 c0 00 00  04 00 01 00 00 00 00 01  |b...$...........|    Channel38: Emergency System = System1
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 33 00  |C.h.a.n.n.e.l.3.|
+38 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |8...............|
+
+62 14 00 e0 24 c0 01 00  04 00 00 00 00 00 00 01  |b...$...........|    Channel39: Contact Name = Contact1
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 33 00  |C.h.a.n.n.e.l.3.|
+39 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |9...............|
+
+62 14 00 e0 24 c0 00 00  04 00 00 00 01 00 00 01  |b...$...........|    Channel40: Group List = GroupList1
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 34 00  |C.h.a.n.n.e.l.4.|
+30 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |0...............|
+
+62 f4 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |b...$...........|    Channel41: Color Code = 15
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 34 00  |C.h.a.n.n.e.l.4.|
+31 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |1...............|
+
+62 18 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |b...$...........|    Channel42: Repeater Slot = 2
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 34 00  |C.h.a.n.n.e.l.4.|
+32 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |2...............|
+
+62 14 00 e0 24 d0 00 00  04 00 00 00 00 00 00 01  |b...$...........|    Channel43: In Call Criteria = Follow Admit Criteria
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 34 00  |C.h.a.n.n.e.l.4.|
+33 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |3...............|
+
+62 14 00 e0 24 e0 00 00  04 00 00 00 00 00 00 01  |b...$...........|    Channel44: In Call Criteria = TX Interrupt
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 34 00  |C.h.a.n.n.e.l.4.|
+34 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |4...............|
+
+62 14 10 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |b...$...........|    Channel45: Privacy = Basic, Privacy No. = 1
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 34 00  |C.h.a.n.n.e.l.4.|
+35 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |5...............|
+
+62 14 20 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |b. .$...........|    Channel46: Privacy = Enhanced, Privacy No. = 1
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 34 00  |C.h.a.n.n.e.l.4.|
+36 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |6...............|
+
+62 14 1f e0 24 c0 00 00  04 00 00 00 00 00 00 01  |b...$...........|    Channel47: Privacy = Basic, Privacy No. = 16
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 34 00  |C.h.a.n.n.e.l.4.|
+37 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |7...............|
+
+62 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |b...$...........|    Channel48: DCDM Switch = Enable, Leader/MS = Leader
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff e7  |...@...@........|
+43 00 68 00 61 00 6e 00  6e 00 65 00 6c 00 34 00  |C.h.a.n.n.e.l.4.|
+38 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |8...............|
+
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  |a...$...........|    Empty
+00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  |...@...@........|
+00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
+00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
+
+
+                         -8-        -12-  -14-   -16-                     -24-     -27-28-     -31-
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel1: all off/none, analog, squelch=1, tot=60s, power=high, rx=400.0
+65 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel2: analog, Bandwidth = 20kHz
+69 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel3: Bandwidth = 25kHz
+61 14 00 e0 24 c0 00 00  04 00 00 01 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel4: Scan List = ScanList1
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 09  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel5: Squelch = 9
+61 14 00 e1 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel6: RX Ref Frequency = Medium
+61 14 00 e2 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel7: RX Ref Frequency = High
+61 14 00 e0 25 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel8: TX Ref Frequency = Medium
+61 14 00 e0 26 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel9: TX Ref Frequency = High
+61 14 00 e0 24 c0 00 00  25 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel10: TOT = 55s
+61 14 00 e0 24 c0 00 00  04 ff 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel11: TOT Rekey Delay = 255s
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 fe ff  Channel12: Power = Middle
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 fc ff  Channel13: Power = Low
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  56 34 12 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel14: RX frequency = 401.23456
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 56 34 12 40  ff ff ff ff 00 00 ff ff  Channel15: TX frequency = 401.23456
+61 14 00 e0 64 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel16: Admit Criteria = Channel Free
+61 14 00 e0 a4 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel17: Admit Criteria = Correct CTCSS/CDCSS
+71 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel18: Auto Scan = Enable
+61 16 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel19: Rx Only = Enable
+e1 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel20: Lone Worker = Enable
+61 14 00 e0 34 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel21: VOX = Enable
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  93 06 ff ff 00 00 ff ff  Channel22: CTCSS/DCS Dec = 69.3
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  23 80 ff ff 00 00 ff ff  Channel23: CTCSS/DCS Dec = D023N
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  54 c7 ff ff 00 00 ff ff  Channel24: CTCSS/DCS Dec = D754I
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 04 00 ff ff  Channel25: Rx Signaling System = DTMF-4
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff 93 06 00 00 ff ff  Channel26: CTCSS/DCS Enc = 69.3
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff 23 80 00 00 ff ff  Channel27: CTCSS/DCS Enc = D023N
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff 54 c7 00 00 ff ff  Channel28: CTCSS/DCS Enc = D754I
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 04 ff ff  Channel29: Tx Signaling System = DTMF-4
+61 14 00 e0 24 00 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel30: Non-QT/DQT Turn-off Freq = 259.2Hz
+61 14 00 e0 24 40 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel31: Non-QT/DQT Turn-off Freq = 55.2Hz
+61 14 00 60 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel32: Display PTT ID = Enable
+62 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel33: all off/none, digital, squelch=1, tot=60s, power=high, rx=400.0, color code=1, repeater slot=1
+62 14 40 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel34: Private Call Confirmed = Enable
+62 14 00 e8 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel35: Emergency Alarm Ack = Enable
+62 14 80 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel36: Data Call Confirmed = Enable
+62 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff f7  Channel37: DCDM Switch = Enable, Leader/MS = MS
+62 14 00 e0 24 c0 00 00  04 00 01 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel38: Emergency System = System1
+62 14 00 e0 24 c0 01 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel39: Contact Name = Contact1
+62 14 00 e0 24 c0 00 00  04 00 00 00 01 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel40: Group List = GroupList1
+62 f4 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel41: Color Code = 15
+62 18 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel42: Repeater Slot = 2
+62 14 00 e0 24 d0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel43: In Call Criteria = Follow Admit Criteria
+62 14 00 e0 24 e0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel44: In Call Criteria = TX Interrupt
+62 14 10 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel45: Privacy = Basic, Privacy No. = 1
+62 14 20 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel46: Privacy = Enhanced, Privacy No. = 1
+62 14 1f e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Channel47: Privacy = Basic, Privacy No. = 16
+62 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff e7  Channel48: DCDM Switch = Enable, Leader/MS = Leader
+61 14 00 e0 24 c0 00 00  04 00 00 00 00 00 00 01  00 00 00 40 00 00 00 40  ff ff ff ff 00 00 ff ff  Empty
+
+
+typedef struct {
+    //
+    // Byte 0
+    //
+    uint8_t channel_mode        : 2,    // Mode: Analog or Digital
+#define MODE_ANALOG     1
+#define MODE_DIGITAL    2
+
+            bandwidth           : 2,    // Bandwidth: 12.5 or 20 or 25 kHz
+#define BW_12_5_KHZ     0
+#define BW_20_KHZ       1
+#define BW_25_KHZ       2
+
+            autoscan            : 1,    // Autoscan Enable
+            _unused1            : 2,    // 0b11
+            lone_worker         : 1;    // Lone Worker
+
+    //
+    // Byte 1
+    //
+    uint8_t _unused2            : 1,    // 0
+            rx_only             : 1,    // RX Only Enable
+            repeater_slot       : 2,    // Repeater Slot: 1 or 2
+            colorcode           : 4;    // Color Code: 1...15
+
+    //
+    // Byte 2
+    //
+    uint8_t privacy_no          : 4,    // Privacy No. (+1): 1...16
+            privacy             : 2,    // Privacy: None, Basic or Enhanced
+#define PRIV_NONE       0
+#define PRIV_BASIC      1
+#define PRIV_ENHANCED   2
+
+            private_call_conf   : 1,    // Private Call Confirmed
+            data_call_conf      : 1;    // Data Call Confirmed
+
+    //
+    // Byte 3
+    //
+    uint8_t rx_ref_frequency    : 2,    // RX Ref Frequency: Low, Medium or High
+#define REF_LOW         0
+#define REF_MEDIUM      1
+#define REF_HIGH        2
+
+            _unused3            : 1,    // 0
+            emergency_alarm_ack : 1,    // Emergency Alarm Ack
+            _unused4            : 3,    // 0b110
+            display_pttid_dis   : 1;    // Display PTT ID (inverted)
+
+    //
+    // Byte 4
+    //
+    uint8_t tx_ref_frequency    : 2,    // RX Ref Frequency: Low, Medium or High
+            _unused5            : 2,    // 0b01
+            vox                 : 1,    // VOX Enable
+            _unused6            : 1,    // 1
+            admit_criteria      : 2;    // Admit Criteria: Always, Channel Free or Correct CTS/DCS
+#define ADMIT_ALWAYS    0
+#define ADMIT_CH_FREE   1
+#define ADMIT_TONE      2
+
+    //
+    // Byte 5
+    //
+    uint8_t _unused7            : 4,    // 0
+            in_call_criteria    : 2,    // In Call Criteria: Always, Follow Admit Criteria or TX Interrupt
+#define INCALL_ALWAYS   0
+#define INCALL_ADMIT    1
+#define INCALL_TXINT    2
+
+            turn_off_freq       : 2;    // Non-QT/DQT Turn-off Freq.: None, 259.2Hz or 55.2Hz
+#define TURNOFF_NONE    3
+#define TURNOFF_259_2HZ 0
+#define TURNOFF_55_2HZ  1
+
+    //
+    // Bytes 6-7
+    //
+    uint16_t contact_name_index;        // Contact Name: Contact1...
+
+    //
+    // Bytes 8-9
+    //
+    uint8_t tot;                        // TOT x 15sec: 0-Infinite, 1=15s... 37=255s
+    uint8_t tot_rekey_delay;            // TOT Rekey Delay: 0s...255s
+
+    //
+    // Bytes 10-11
+    //
+    uint8_t emergency_system_index;     // Emergency System: None, System1...32
+    uint8_t scan_list_index;            // Scan List: None, ScanList1...250
+
+    //
+    // Bytes 12-13
+    //
+    uint8_t group_list_index;           // Group List: None, GroupList1...250
+    uint8_t _unused8;                   // 0
+
+    //
+    // Bytes 14-15
+    //
+    uint8_t _unused9;                   // 0
+    uint8_t squelch;                    // Squelch: 0...9
+
+    //
+    // Bytes 16-23
+    //
+    uint32_t rx_frequency;              // RX Frequency: 8 digits BCD
+    uint32_t tx_frequency;              // TX Frequency: 8 digits BCD
+
+    //
+    // Bytes 24-27
+    //
+    uint16_t ctcss_dcs_decode;          // CTCSS/DCS Dec: 4 digits BCD
+    uint16_t ctcss_dcs_encode;          // CTCSS/DCS Enc: 4 digits BCD
+
+    //
+    // Bytes 28-29
+    //
+    uint8_t rx_signaling_syst;          // Rx Signaling System: Off, DTMF-1...4
+    uint8_t tx_signaling_syst;          // Tx Signaling System: Off, DTMF-1...4
+
+    //
+    // Byte 30
+    //
+    uint8_t power               : 2,    // Power: Low, Middle, High
+#define POWER_HIGH      3
+#define POWER_LOW       0
+#define POWER_MIDDLE    2
+
+            _unused10           : 6;    // 0b111111
+
+    //
+    // Byte 31
+    //
+    uint8_t dcdm_switch_dis     : 1,    // DCDM switch (inverted)
+            _unused11           : 3,    // 0b111
+            leader_ms           : 1,    // Leader/MS: Leader or MS
+#define DCDM_LEADER     0
+#define DCDM_MS         1
+
+            _unused12           : 3;    // 0b111
+
+    //
+    // Bytes 32-63
+    //
+    uint16_t name[16];                  // Channel Name (Unicode)
+} channel_t;

@@ -1,0 +1,65 @@
+Contact1, Call Type = Group Call, Call ID = 1, Call Receive Tone = No
+
+    01 00 00 c1
+    43 00 6f 00 6e 00 74 00 61 00 63 00 74 00 31 00
+    00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+Contact2, Call Type = Private Call, Call ID = 1, Call Receive Tone = No
+
+    01 00 00 c2
+    43 00 6f 00 6e 00 74 00 61 00 63 00 74 00 32 00
+    00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+Contact3, Call Type = All Call, Call ID = 16777215, Call Receive Tone = No
+
+    ff ff ff c3
+    43 00 6f 00 6e 00 74 00 61 00 63 00 74 00 33 00
+    00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+Contact4, Call Type = Group Call, Call ID = 2, Call Receive Tone = No
+
+    02 00 00 c1
+    43 00 6f 00 6e 00 74 00 61 00 63 00 74 00 34 00
+    00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+Contact5, Call Type = Group Call, Call ID = 3, Call Receive Tone = Yes
+
+    03 00 00 e1
+    43 00 6f 00 6e 00 74 00 61 00 63 00 74 00 35 00
+    00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+    CallId = binaryToNumeric (buffer, ofs + 0, 24);
+    CallReceiveTone = bitsToNumeric (buffer, ofs + 26, 1);
+    CallType = bitsToNumeric (buffer, ofs + 30, 2);
+    Name, 256);
+
+Empty
+
+    ff ff ff c0
+    00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+    00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+
+typedef struct {
+    //
+    // Bytes 0-2
+    //
+    uint32_t id                 : 24;   // Call ID: 1...16777215
+
+    //
+    // Byte 3
+    //
+    uint8_t type                : 2,    // Call Type: Group Call, Private Call or All Call
+#define CALL_GROUP      1
+#define CALL_PRIVATE    2
+#define CALL_ALL        3
+
+            _unused1            : 3,    // 0
+            receive_tone        : 1,    // Call Receive Tone: No or yes
+            _unused2            : 2;    // 0b11
+
+    //
+    // Bytes 4-19
+    //
+    uint16_t name[16];                  // Contact Name (Unicode)
+} contact_t;
