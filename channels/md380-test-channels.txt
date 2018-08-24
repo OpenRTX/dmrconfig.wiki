@@ -1,0 +1,89 @@
+UV380 configuration for testing channels.
+
+Channel1: all off/none, analog, squelch=Normal, tot=60s, power=high, rx=400.0
+
+Channel2: analog, Bandwidth = 20kHz
+
+Channel3: Bandwidth = 25kHz
+
+Channel4: Scan List = ScanList1
+
+Channel5: Squelch = Tight
+
+Channel6: RX Ref Frequency = Medium
+
+Channel7: RX Ref Frequency = High
+
+Channel8: TX Ref Frequency = Medium
+
+Channel9: TX Ref Frequency = High
+
+Channel10: TOT = 15s
+
+Channel11: TOT Rekey Delay = 255s
+
+Channel12: Power = Low
+
+Channel13: RX frequency = 401.23456
+
+Channel14: TX frequency = 401.23456
+
+Channel15: Admit Criteria = Channel Free
+
+Channel16: Admit Criteria = Correct CTCSS/CDCSS
+
+Channel17: Auto Scan = Enable
+
+Channel18: Rx Only = Enable
+
+Channel19: Lone Worker = Enable
+
+Channel20: VOX = Enable
+
+Channel21: Allow Talkaround = Enable
+
+Channel22: CTCSS/DCS Dec = 69.3
+
+Channel23: CTCSS/DCS Dec = D023N
+
+Channel24: CTCSS/DCS Dec = D754I
+
+Channel25: Rx Signaling System = DTMF-4
+
+Channel26: CTCSS/DCS Enc = 69.3
+
+Channel27: CTCSS/DCS Enc = D023N
+
+Channel28: CTCSS/DCS Enc = D754I
+
+Channel29: Tx Signaling System = DTMF-4
+
+Channel30 Display PTT ID = Enable
+
+Channel31: all off/none, digital, squelch=Normal, power=high, rx=400.0, color code=1, repeater slot=1
+
+Channel32: Private Call Confirmed = Enable
+
+Channel33: Emergency Alarm Ack = Enable
+
+Channel34: Data Call Confirmed = Enable
+
+Channel35: Compressed UDP Data header = Enable
+
+Channel36: Emergency System = System1
+
+Channel37: Contact Name = Contact1
+
+Channel38: Group List = GroupList1
+
+Channel39: Color Code = 15
+
+Channel40: Repeater Slot = 2
+
+Channel41: In Call Criteria = Follow Admit Criteria
+
+Channel42: Privacy = Basic, Privacy No. = 1
+
+Channel43: Privacy = Enhanced, Privacy No. = 1
+
+Channel44: Privacy = Basic, Privacy No. = 16
