@@ -18,7 +18,7 @@ Channel8: TX Ref Frequency = Medium
 
 Channel9: TX Ref Frequency = High
 
-Channel10: TOT = 55s
+Channel10: TOT = 555s
 
 Channel11: TOT Rekey Delay = 255s
 
@@ -69,8 +69,6 @@ Channel33: all off/none, digital, squelch=1, tot=60s, power=high, rx=400.0, colo
 Channel34: Private Call Confirmed = Enable
 
 Channel35: Emergency Alarm Ack = Enable
-
-Channel36: Data Call Confirmed = Enable
 
 Channel36: Data Call Confirmed = Enable
 
