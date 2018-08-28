@@ -1,6 +1,20 @@
-README.txt
 
-md380-NorCal-Brandmeister.rdt - from https://norcal-brandmeister.org/network/code-plugs/
+md-uv380-factory.rdt                    - image of my MD-UV380, as it came from factory
 
-md-uv380-factory.rdt - image of my MD-UV380, read by CPS v1.07
-md-uv380-empty.rdt - empty image, created by CPS v1.07
+md-uv380-factory-dfu.img                - same factory image, obtained by md380_dfu utility
+
+md-uv380-empty.rdt                      - empty image, as created by CPS command File/New
+
+md-uv380-empty-with-csv.16mb            - full 16Mbytes image of empty configuration with CSV contacts loaded
+
+md380-norcal-brandmeister.rdt           - configuration from https://norcal-brandmeister.org/network/code-plugs/
+
+generic.norcal.md380.uhf.20161103b.rdt  - another one from https://norcal-brandmeister.org/network/code-plugs/
+
+md2017-7-23-2017.rdt                    - from https://dmrtexas.net/california-021318/
+
+md2017-DualHotspot-PNW-2017-07-19.rdt   - from https://github.com/n7ekb/md2017
+
+md380-baynet-full-codeplug-rev1.rdt     - from http://www.bay-net.org/ww6bay_dmr.html
+
+md-uv380_bm_2018-08-07.rdt              - from http://www.ydingrepeater.dk/brandmeister/code-plugs/
