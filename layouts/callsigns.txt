@@ -1,0 +1,53 @@
+Structure of ID/callsign table
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    * 120 bytes per record
+    * Start address 0x204003, block number 2+2062
+    * Note offset 3 bytes
+
+struct {
+    unsigned dmrid   : 24;      //
+    unsigned _unused : 8;       // 0xff
+    uint8_t  callsign[16];      // ascii zero terminated
+    uint8_t  name[100];         // name, nickname, city, state, country
+};
+
+92 17 00 ff                                        = 6034
+47 4a 37 4c 4a 4a 00 ff ff ff ff ff ff ff ff ff  |GJ7LJJ..........|
+
+4e 69 67 65 6c 20 2c 2c 2c 2c 55 6e 69 74 65 64  |Nigel ,,,,United|
+20 4b 69 6e 67 64 6f 6d 00 ff ff ff ff ff ff ff  | Kingdom........|
+ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+ff ff ff ff
+
+
+00204003  92 17 00 ff 47 4a 37 4c  4a 4a 00 ff ff ff ff ff  |....GJ7LJJ......|
+00204013  ff ff ff ff 4e 69 67 65  6c 20 2c 2c 2c 2c 55 6e  |....Nigel ,,,,Un|
+00204023  69 74 65 64 20 4b 69 6e  67 64 6f 6d 00 ff ff ff  |ited Kingdom....|
+00204033  ff ff ff ff ff ff ff ff  ff ff ff ff ff ff ff ff  |................|
+00204043  ff ff ff ff ff ff ff ff  ff ff ff ff ff ff ff ff  |................|
+00204053  ff ff ff ff ff ff ff ff  ff ff ff ff ff ff ff ff  |................|
+00204063  ff ff ff ff ff ff ff ff  ff ff ff ff ff ff ff ff  |................|
+
+00204073  ff ff ff ff ff ff ff ff  0c ad 00 ff 47 57 31 53  |............GW1S|
+00204083  59 47 00 ff ff ff ff ff  ff ff ff ff 41 6e 64 79  |YG..........Andy|
+00204093  20 2c 2c 44 65 65 73 69  64 65 2c 2c 55 6e 69 74  | ,,Deeside,,Unit|
+002040a3  65 64 20 4b 69 6e 67 64  6f 6d 00 ff ff ff ff ff  |ed Kingdom......|
+002040b3  ff ff ff ff ff ff ff ff  ff ff ff ff ff ff ff ff  |................|
+*
+002040f3  51 e0 10 ff 4b 4b 36 59  4c 57 00 ff ff ff ff ff  |Q...KK6YLW......|
+00204103  ff ff ff ff 52 6f 62 65  72 74 20 4c 20 47 61 72  |....Robert L Gar|
+00204113  76 69 6e 2c 2c 43 68 75  6c 61 20 56 69 73 74 61  |vin,,Chula Vista|
+00204123  2c 43 61 6c 69 66 6f 72  6e 69 61 2c 55 6e 69 74  |,California,Unit|
+00204133  65 64 20 53 74 61 74 65  73 00 ff ff ff ff ff ff  |ed States.......|
+00204143  ff ff ff ff ff ff ff ff  ff ff ff ff ff ff ff ff  |................|
+*
+00204163  ff ff ff ff ff ff ff ff  52 e0 10 ff 4b 36 46 45  |........R...K6FE|
+00204173  44 00 ff ff ff ff ff ff  ff ff ff ff 46 72 61 6e  |D...........Fran|
+00204183  6b 20 45 20 44 65 63 75  69 72 65 2c 2c 52 61 6e  |k E Decuire,,Ran|
+00204193  63 68 6f 20 43 75 63 61  6d 6f 6e 67 61 2c 43 61  |cho Cucamonga,Ca|
+002041a3  6c 69 66 6f 72 6e 69 61  2c 55 6e 69 74 65 64 20  |lifornia,United |
+002041b3  53 74 61 74 65 73 00 ff  ff ff ff ff ff ff ff ff  |States..........|
+002041c3  ff ff ff ff ff ff ff ff  ff ff ff ff ff ff ff ff  |................|
