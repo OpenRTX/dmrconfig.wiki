@@ -1,0 +1,7 @@
++ dmrconfig -c ../files/md-uv380-empty.rdt t1-id.conf
+Read codeplug from file '../files/md-uv380-empty.rdt'.
+Read configuration from file 't1-id.conf'.
+Total 1 channels, 1 zones, 1 scanlists, 1 contacts, 1 grouplists.
+Write codeplug to file 'device.img'.
++ mv device.img t1-result.img
++ hd t1-result.img

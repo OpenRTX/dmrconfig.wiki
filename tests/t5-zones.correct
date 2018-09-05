@@ -1,0 +1,9 @@
++ dmrconfig -c t1-result.img t5-zones.conf
+Read codeplug from file 't1-result.img'.
+Read configuration from file 't5-zones.conf'.
+Total 14 channels, 1 zones, 0 scanlists, 1 contacts, 1 grouplists.
+Write codeplug to file 'device.img'.
++ mv device.img t5-result.img
++ hd t5-result.img
++ dmrconfig t5-result.img
+Read codeplug from file 't5-result.img'.

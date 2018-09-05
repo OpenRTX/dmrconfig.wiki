@@ -1,4 +1,23 @@
+TESTS   = t1-id \
+          t2-digital \
+          t3-analog \
+          t4-scanlists \
+          t5-zones \
+          t6-contacts \
+          t7-grouplists \
+          t8-parse \
+          t9-messages
+
 all:
 
+tests:
+	for t in $(TESTS); do \
+            echo -n "$$t - "; \
+	    ./$$t.sh 2> $$t.stderr > /dev/null; \
+	    if diff -q $$t.correct $$t.stderr; \
+            then echo "test PASS"; \
+            else echo "test FAIL"; fi \
+        done
+
 clean:
-	rm -f *result*
+	rm -f *result* *.stderr

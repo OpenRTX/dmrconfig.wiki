@@ -1,0 +1,9 @@
++ dmrconfig -c t1-result.img t6-contacts.conf
+Read codeplug from file 't1-result.img'.
+Read configuration from file 't6-contacts.conf'.
+Total 1 channels, 1 zones, 1 scanlists, 2 contacts, 1 grouplists.
+Write codeplug to file 'device.img'.
++ mv device.img t6-result.img
++ hd t6-result.img
++ dmrconfig t6-result.img
+Read codeplug from file 't6-result.img'.
