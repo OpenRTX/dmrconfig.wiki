@@ -21,6 +21,6 @@ Three additional functions:
  * [md380-baynet-full-codeplug-rev1.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md380-baynet-full-codeplug-rev1.conf) - [Bay-Net](http://www.bay-net.org/ww6bay_dmr.html) configuration.
  * [md2017-7-23-2017.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md2017-7-23-2017.conf) - configuration for Central Valley in California from [DMRTexas.net](https://dmrtexas.net/california-021318/).
  * [md2017-DualHotspot-PNW-2017-07-19.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md2017-DualHotspot-PNW-2017-07-19.conf) - configuration by [N7EKB](https://n7ekb.net/tytera.php)
- * [md-uv380_bm_2018-08-07.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md-uv380_bm_2018-08-07.conf) - configuration for Denmark by [OZ3ZU](from http://www.ydingrepeater.dk/brandmeister/code-plugs/).
+ * [md-uv380_bm_2018-08-07.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md-uv380_bm_2018-08-07.conf) - configuration for Denmark by [OZ3ZU](http://www.ydingrepeater.dk/brandmeister/code-plugs/).
  * [md-uv380-factory.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md-uv380-factory.conf) - image of MD-UV380, as it came from factory.
  * [md-uv380-empty.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md-uv380-empty.conf) - empty image, created by official TYT CPS software.
