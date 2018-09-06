@@ -4,15 +4,15 @@ DMRconfig is a command line utility for programming digital radios.
 
 The utility performs three major functions:
 
- * [Howto-Read-Codeplug](Howto-Read-Codeplug.md): read codeplug from the radio and save it to a binary file 'device.img'. Also save a text script to 'device.conf'.
- * [Howto-Write-Codeplug](Howto-Write-Codeplug.md): write a binary codeplug to the radio.
- * [Howto-Configure-Radio](Howto-Configure-Radio.md): configure the radio from a text script.
+ * [Howto-Read-Codeplug](Howto-Read-Codeplug): read codeplug from the radio and save it to a binary file 'device.img'. Also save a text script to 'device.conf'.
+ * [Howto-Write-Codeplug](Howto-Write-Codeplug): write a binary codeplug to the radio.
+ * [Howto-Configure-Radio](Howto-Configure-Radio): configure the radio from a text script.
 
 Three additional functions:
 
- * [Howto-Extract-Configuration](Howto-Extract-Configuration.md): decompile a binary codeplug into a text script.
- * [Howto-Configure-Codeplug](Howto-Configure-Codeplug.md): apply a text script to a binary codeplug file.
- * [Howto-Update-CSV](Howto-Update-CSV.md): update the radio's database of ham callsigns from a CSV file.
+ * [Howto-Extract-Configuration](Howto-Extract-Configuration): decompile a binary codeplug into a text script.
+ * [Howto-Configure-Codeplug](Howto-Configure-Codeplug): apply a text script to a binary codeplug file.
+ * [Howto-Update-CSV](Howto-Update-CSV): update the radio's database of ham callsigns from a CSV file.
 
 ## Configuration Examples
 
