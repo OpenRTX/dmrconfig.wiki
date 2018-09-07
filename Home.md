@@ -1,5 +1,9 @@
 DMRconfig is a command line utility for programming digital radios.
 
+## Releases:
+
+ * [Repease 0.3](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.3.zip): binaries for Linux and Mac OS X.
+
 ## Tutorials
 
 The utility performs three major functions:

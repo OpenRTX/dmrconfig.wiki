@@ -18,3 +18,5 @@ md2017-DualHotspot-PNW-2017-07-19.rdt   - from https://github.com/n7ekb/md2017
 md380-baynet-full-codeplug-rev1.rdt     - from http://www.bay-net.org/ww6bay_dmr.html
 
 md-uv380_bm_2018-08-07.rdt              - from http://www.ydingrepeater.dk/brandmeister/code-plugs/
+
+custom_contacts_md2017.zip              - full list of DMR contacts on Aug 2017, from http://www.amateurradio.digital/
