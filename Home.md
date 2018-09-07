@@ -13,6 +13,36 @@ Supported radios:
 
  * [Repease 0.3](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.3.zip): binaries for Linux and Mac OS X.
 
+## Usage
+
+Read codeplug from the radio and save it to file 'device.img',
+and also save text configuration to 'device.conf':
+
+    dmrconfig -r
+
+Write codeplug to the radio:
+
+    dmrconfig -w file.img
+
+Show configuration from the codeplug file:
+
+    dmrconfig file.img
+
+Configure the radio from text file.
+Previous codeplug is saved to 'backup.img':
+
+    dmrconfig -c file.conf
+
+Apply configuration from text file to the codeplug file:
+
+    dmrconfig -c file.img file.conf
+
+Update database of contacts from CSV file:
+
+    dmrconfig -u file.csv
+
+Add -t option to trace the USB protocol.
+
 ## Tutorials
 
 The utility performs three major functions:
@@ -37,3 +67,15 @@ Three additional functions:
  * [md-uv380_bm_2018-08-07.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md-uv380_bm_2018-08-07.conf) - configuration for Denmark by [OZ3ZU](http://www.ydingrepeater.dk/brandmeister/code-plugs/).
  * [md-uv380-factory.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md-uv380-factory.conf) - configuration of my MD-UV380, as it came from factory.
  * [md-uv380-empty.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md-uv380-empty.conf) - empty configuration, created by official TYT CPS software (command File/New).
+
+## Sources
+
+Sources are distributed freely under the terms of Apache 2.0 license.
+You can download the sources vith GIT:
+
+    git clone https://github.com/sergev/dmrconfig
+
+To build on Linux or Mac OS X, use:
+
+    make
+    make install
