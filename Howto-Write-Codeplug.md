@@ -13,4 +13,4 @@ Close device.
 ```
 
 Input binary file can have IMG format (compatible with md380tools)
-or RDT format (compatible with native TYT CPS).
+or RDT format (compatible with native CPS software).

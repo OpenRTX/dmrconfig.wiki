@@ -1,5 +1,14 @@
 DMRconfig is a command line utility for programming digital radios.
 
+Supported radios:
+
+ * [TYT MD-380](http://www.tyt888.com/?mod=product_show&id=78), [Retevis RT3](http://www.retevis.com/dmr-radio-rt3-uhf-1000ch-digital-two-way-radio-walkie-talkie), [RT8](http://www.retevis.com/ip67-waterproof-dustproof-dmr-gps-digital-radio)
+ * [TYT MD-2017](http://www.tyt888.com/?mod=product_show&id=110), [Retevis RT82](http://www.retevis.com/rt82-144-430mhz-dmr-dual-band-radio) (untested)
+ * [TYT MD-UV380](http://www.tyt888.com/?mod=product_show&id=127)
+ * [Zastone D900](http://www.zastone.com/product/showproduct.php?id=149&lang=en) (untested)
+ * [Zastone DP880](http://www.zastone.com/product/showproduct.php?id=152&lang=en) (untested)
+ * [Radtel RT-27D](http://www.miklor.com/COM/Review_RT27D.php) (untested)
+
 ## Releases:
 
  * [Repease 0.3](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.3.zip): binaries for Linux and Mac OS X.
