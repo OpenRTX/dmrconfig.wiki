@@ -9,7 +9,7 @@ Supported radios:
  * [Zastone DP880](http://www.zastone.com/product/showproduct.php?id=152&lang=en) (untested)
  * [Radtel RT-27D](http://www.miklor.com/COM/Review_RT27D.php) (untested)
 
-## Releases:
+## Releases
 
  * [Release 0.4](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.4.zip): binaries for Windows, Linux and Mac OS X.
  * [Release 0.3](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.3.zip): binaries for Linux and Mac OS X.
