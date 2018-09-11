@@ -13,8 +13,9 @@ Supported radios:
 
 ## Releases
 
- * [Release 0.4](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.4.zip): binaries for Windows, Linux and Mac OS X.
- * [Release 0.3](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.3.zip): binaries for Linux and Mac OS X.
+ * [Release 0.5](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.5.zip): Added support for MD-UV390, MD-9600 and Retevis RT3S. Fixed bug in -u option. Added option -l: list all supported radios.
+ * [Release 0.4](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.4.zip): Added binaries for Windows.
+ * [Release 0.3](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.3.zip): Binaries for Linux and Mac OS X.
 
 ## Usage
 
