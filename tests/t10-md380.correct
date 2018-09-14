@@ -1,0 +1,7 @@
++ dmrconfig -c ../files/md380-empty.rdt t10-md380.conf
+Read codeplug from file '../files/md380-empty.rdt'.
+Read configuration from file 't10-md380.conf'.
+Total 1 channels, 1 zones, 1 scanlists, 1 contacts, 1 grouplists.
+Write codeplug to file 'device.img'.
++ mv device.img t10-result.img
++ hd t10-result.img

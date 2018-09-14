@@ -13,6 +13,7 @@ Supported radios:
 
 ## Releases
 
+ * [Release 0.7](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.7.zip): Less strict check for a model compatibility.
  * [Release 0.6](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.6.zip): Fixed critical bug in contact type.
 
 ## Usage

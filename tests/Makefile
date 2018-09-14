@@ -6,7 +6,9 @@ TESTS   = t1-id \
           t6-contacts \
           t7-grouplists \
           t8-parse \
-          t9-messages
+          t9-messages \
+          t10-md380 \
+          t11-uv380
 
 all:
 
