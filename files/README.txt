@@ -27,6 +27,8 @@ rd5r-baden-wuertemburg-codeplug-v3.dat  - Baden Wuertemburg, Germany (includes a
 
 rd5r-s-yorks-codeplug-v3.dat            - South Yorkshire,England (Contains just a few DMR repeaters around the Huddesfield area)
 
+rd5r-empty.dat                          - empty image, as created by CPS command File/New
+
 rd5r-factory.dat                        - image of my RD-5R, as it came from factory
 
-rd5r-empty.dat                          - empty image, as created by CPS command File/New
+rd5r-factory.img                        - same image, obtained by dmrconfig (full address range)
