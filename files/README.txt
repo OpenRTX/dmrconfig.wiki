@@ -20,3 +20,13 @@ md380-baynet-full-codeplug-rev1.rdt     - from http://www.bay-net.org/ww6bay_dmr
 md-uv380_bm_2018-08-07.rdt              - from http://www.ydingrepeater.dk/brandmeister/code-plugs/
 
 custom_contacts_md2017.zip              - full list of DMR contacts on Aug 2017, from http://www.amateurradio.digital/
+
+rd5r-bayern-codeplug-v3.dat             - Bavaria, Germany (includes all DMR repeaters in Bavaria at time of creation)
+
+rd5r-baden-wuertemburg-codeplug-v3.dat  - Baden Wuertemburg, Germany (includes all DMR repeaters in Baden Wuertemburg at time of creation)
+
+rd5r-s-yorks-codeplug-v3.dat            - South Yorkshire,England (Contains just a few DMR repeaters around the Huddesfield area)
+
+rd5r-factory.dat                        - image of my RD-5R, as it came from factory
+
+rd5r-empty.dat                          - empty image, as created by CPS command File/New
