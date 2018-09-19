@@ -1,0 +1,109 @@
+            Rx Freq = 140.00000 MHz
+            Squelch Level = 5
+            Tx Freq = 150.00000 MHz
+            Power Level = High
+            (TOT = Infinity)
+            (TOT Rekey Delay = 5)
+            Vox = Off
+            (Admit Criteria = Always)
+            Scan List = None
+            (Auto Scan = Off)
+            (Lone Work = Off)
+            Allow Talkaround = Off
+            RxOnly = Off
+    Analog:
+            Bandwidth = 25kHz
+            (STE = Frequency)
+            Non STE = None
+            Rx Tone = None
+            Rx Signaling System = Off
+            (PL for Data = Off)
+            Tx Tone = None
+            Tx Signaling System = Off
+            (PTTID Type = None)
+            (ARTS = Disable)
+
+
+00 00 00 14 00 00 00 15  00 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 82 00 00 00 05 Channel1:   Mode = Analog,
+
+00 00 00 40 00 00 00 40  00 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 82 00 00 00 05 Channel2:   Rx Freq = 400.00000 MHz, Tx Freq = 500.00000 MHz
+         ^^          ^^
+
+00 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 82 00 00 00 01 Channel3:   Squelch Level = 1
+                                                                                                 ^
+00 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 02 00 00 00 05 Channel4:   Power Level = Low
+                                                                                    ^
+00 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 c2 00 00 00 05 Channel5:   Vox = On
+                                                                                    ^
+00 00 00 00 05 00 50 01  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 82 00 00 00 05 Channel6:   Scan List = Scanlist1
+                      ^
+00 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 8a 00 00 00 05 Channel7:   Allow Talkaround = On
+                                                                                     ^
+00 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 86 00 00 00 05 Channel8:   RxOnly = On
+                                                                                     ^
+00 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 80 00 00 00 05 Channel9:   Bandwidth = 12.5kHz
+                                                                                     ^
+00 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 20 82 00 00 00 05 Channel10:  Non STE = Frequency
+                                                                                 ^
+00 00 00 00 05 00 50 00  70 06 ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 82 00 00 00 05 Channel11:  Rx Tone = 67.0
+                         ^^ ^^
+00 00 00 00 05 00 50 00  17 80 ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 82 00 00 00 05 Channel12:  Rx Tone = D017N
+                         ^^ ^^
+00 00 00 00 05 00 50 00  54 c7 ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 82 00 00 00 05 Channel13:  Rx Tone = D754I
+                         ^^ ^^
+00 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 01  16 00 00 00 00 00 00 00  00 00 00 82 00 00 00 05 Channel14:  Rx Signaling System = DTMF
+                                               ^
+00 00 00 00 05 00 50 00  ff ff 70 06 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 82 00 00 00 05 Channel15:  Tx Tone = 67.0
+                               ^^ ^^
+00 00 00 00 05 00 50 00  ff ff ff ff 00 01 00 00  16 00 00 00 00 00 00 00  00 00 00 82 00 00 00 05 Channel16:  Tx Signaling System = DTMF
+                                         ^
+    Digital:
+            (Privacy = Off)
+            (Privacy Group = None)
+            RX Group List = None
+            Color Code = 0
+            Emergency System = None
+            Contact = None
+            Repeater Slot = 1
+            Private Call Confirmed = Off
+            (Data Call Confirmed = Off)
+            (Emergency Alarm Ack = Off)
+            Dual Capacity Direct Mode = Off
+
+
+01 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 82 00 00 00 05 Channel21:  Mode = Digital
+ ^
+01 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 01 00 00 00 00  00 00 00 82 00 00 00 05 Channel22:  RX Group List = GroupList1
+                                                            ^
+01 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 0f 00 0f 00 00 00  00 00 00 82 00 00 00 05 Channel23:  Color Code = 15
+                                                         ^     ^
+01 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 01 00 01 00 00 00  00 00 00 82 00 00 00 05 Channel24:  Color Code = 1
+                                                         ^     ^
+01 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 01 00 00  00 00 00 82 00 00 00 05 Channel25:  Emergency System = System1
+                                                                  ^
+01 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 01 00  00 00 00 82 00 00 00 05 Channel26:  Contact = Contact1
+                                                                     ^
+01 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 03 00  00 00 00 82 00 00 00 05 Channel27:  Contact = Contact3
+                                                                     ^
+01 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 40 00 82 00 00 00 05 Channel28:  Repeater Slot = 2
+                                                                              ^
+01 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 01 00 82 00 00 00 05 Channel29:  Private Call Confirmed = On
+                                                                               ^
+01 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 01 82 00 00 00 05 Channel30:  Dual Capacity Direct Mode = On
+                                                                                  ^
+
+24-25-26-27-28-29-30-31--32-33-34-35-36-37-38-39--40-41-42-43-44-45-46-47--48-49-50-51-52-53-54-55
+01 00 00 21 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 82 00 00 00 05 Channel31:  TOT = 495s
+         ^^
+01 00 00 00 05 01 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 82 00 00 00 05 Channel32:  Admit Criteria = Channel Free
+                ^
+01 00 00 00 05 02 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 00 00 82 00 00 00 05 Channel33:  Admit Criteria = Color Code
+                ^
+01 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  00 10 00 82 00 00 00 05 Channel34:  Privacy = On
+                                                                              ^
+01 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 01 00 00 00 00 00 00  00 10 00 82 00 00 00 05 Channel35:  Privacy Group = 53474c39
+                                                      ^                       ^
+01 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  80 00 00 82 00 00 00 05 Channel36:  Data Call Confirmed = On
+                                                                           ^
+01 00 00 00 05 00 50 00  ff ff ff ff 00 00 00 00  16 00 00 00 00 00 00 00  40 00 00 82 00 00 00 05 Channel37:  Emergency Alarm Ack = On
+                                                                           ^
