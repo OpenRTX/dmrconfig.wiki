@@ -7,12 +7,14 @@ Supported radios:
  * [TYT MD-UV380](http://www.tyt888.com/?mod=product_show&id=127)
  * [TYT MD-UV390](http://www.tyt888.com/?mod=product_show&id=129), [Retevis RT3S](https://www.retevis.com/rt3s-gps-dual-band-uhf-vhf-dmr-digital-radio) (untested)
  * [TYT MD-9600](http://www.tyt888.com/?mod=product_show&id=108) (untested)
+ * [Baofeng RD-5R](https://www.radioddity.com/products/radioddity-x-baofeng-rd-5r-dmr-ham-amateur-two-way-radio)
  * [Zastone D900](http://www.zastone.com/product/showproduct.php?id=149&lang=en) (untested)
  * [Zastone DP880](http://www.zastone.com/product/showproduct.php?id=152&lang=en) (untested)
  * [Radtel RT-27D](http://www.miklor.com/COM/Review_RT27D.php) (untested)
 
 ## Releases
 
+ * [Release 0.8](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.8.zip): Added support for Baofeng RD-5R.
  * [Release 0.7](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.7.zip): Less strict check for a model compatibility.
  * [Release 0.6](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.6.zip): Fixed critical bug in contact type.
 
@@ -62,6 +64,7 @@ Three additional functions:
 
 ## Configuration Examples
 
+ * [rd5r-south-bay-area.conf](https://github.com/sergev/dmrconfig/blob/master/examples/rd5r-south-bay-area.conf), [uv380-south-bay-area.conf](https://github.com/sergev/dmrconfig/blob/master/examples/uv380-south-bay-area.conf) - configurations for San Francisco Bay Area by KK6ABQ.
  * [md380-norcal-brandmeister.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md380-norcal-brandmeister.conf) - configuration for Northern California [NorCal BrandMeister Network](https://norcal-brandmeister.org/network/code-plugs/) by W6AWD.
  * [md380-generic-norcal-uhf-20161103b.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md380-generic-norcal-uhf-20161103b.conf) - another [NorCal](https://norcal-brandmeister.org/network/code-plugs/) configuration by AE6TT.
  * [md380-baynet-full-codeplug-rev1.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md380-baynet-full-codeplug-rev1.conf) - [Bay-Net](http://www.bay-net.org/ww6bay_dmr.html) configuration.
