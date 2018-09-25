@@ -5,7 +5,7 @@ TESTS   = t1-id \
           t5-zones \
           t6-contacts \
           t7-grouplists \
-          t8-parse \
+          t8-parse380 \
           t9-messages \
           t10-md380 \
           t11-uv380
