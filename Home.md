@@ -1,4 +1,4 @@
-DMRconfig is a command line utility for programming digital radios.
+DMRconfig is a command line utility for programming digital radios. 
 
 Supported radios:
 
@@ -13,6 +13,7 @@ Supported radios:
  * [Radtel RT-27D](http://www.miklor.com/COM/Review_RT27D.php) (untested)
 
 ## Releases
+Release package contains binaries for Windows, Linux and Mac OS.
 
  * [Release 0.8](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.8.zip): Added support for Baofeng RD-5R.
  * [Release 0.7](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.7.zip): Less strict check for a model compatibility.
