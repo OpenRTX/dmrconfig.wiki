@@ -1,4 +1,4 @@
-DMRconfig is a command line utility for programming digital radios. 
+DMRconfig is a command line utility for programming digital radios. It runs under Windows, Linux or Mac OS.
 
 Supported radios:
 
