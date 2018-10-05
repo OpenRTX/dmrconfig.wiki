@@ -8,7 +8,10 @@ TESTS   = t1-id \
           t8-parse380 \
           t9-messages \
           t10-md380 \
-          t11-uv380
+          t11-uv380 \
+          t12-parse5r \
+          t13-gd77 \
+          t14-parse77
 
 all:
 
