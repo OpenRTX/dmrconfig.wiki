@@ -1,5 +1,5 @@
-+ dmrconfig -c ../files/gd77-empty.dat ../../dmrconfig/examples/gd77-ver311-W5NOR-Oklahoma.conf
-Read codeplug from file '../files/gd77-empty.dat'.
++ dmrconfig -c ../files/gd77/gd77-empty.dat ../../dmrconfig/examples/gd77-ver311-W5NOR-Oklahoma.conf
+Read codeplug from file '../files/gd77/gd77-empty.dat'.
 Read configuration from file '../../dmrconfig/examples/gd77-ver311-W5NOR-Oklahoma.conf'.
 Total 326 channels, 23 zones, 2 scanlists, 857 contacts, 2 grouplists.
 Write codeplug to file 'device.img'.
@@ -8,8 +8,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t14-result1.img
 Read codeplug from file 't14-result1.img'.
 + diff -u ../../dmrconfig/examples/gd77-ver311-W5NOR-Oklahoma.conf t14-result1.conf
-+ dmrconfig -c ../files/gd77-empty.dat ../../dmrconfig/examples/gd77-empty.conf
-Read codeplug from file '../files/gd77-empty.dat'.
++ dmrconfig -c ../files/gd77/gd77-empty.dat ../../dmrconfig/examples/gd77-empty.conf
+Read codeplug from file '../files/gd77/gd77-empty.dat'.
 Read configuration from file '../../dmrconfig/examples/gd77-empty.conf'.
 Total 1 channels, 1 zones, 1 scanlists, 1 contacts, 1 grouplists.
 Write codeplug to file 'device.img'.
@@ -18,8 +18,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t14-result2.img
 Read codeplug from file 't14-result2.img'.
 + diff -u ../../dmrconfig/examples/gd77-empty.conf t14-result2.conf
-+ dmrconfig -c ../files/gd77-empty.dat ../../dmrconfig/examples/gd77-factory.conf
-Read codeplug from file '../files/gd77-empty.dat'.
++ dmrconfig -c ../files/gd77/gd77-empty.dat ../../dmrconfig/examples/gd77-factory.conf
+Read codeplug from file '../files/gd77/gd77-empty.dat'.
 Read configuration from file '../../dmrconfig/examples/gd77-factory.conf'.
 Total 32 channels, 2 zones, 2 scanlists, 3 contacts, 1 grouplists.
 Write codeplug to file 'device.img'.

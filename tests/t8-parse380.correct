@@ -1,5 +1,5 @@
-+ dmrconfig -c ../files/md2017-empty.rdt ../../dmrconfig/examples/md2017-7-23-2017.conf
-Read codeplug from file '../files/md2017-empty.rdt'.
++ dmrconfig -c ../files/uv380/md2017-empty.rdt ../../dmrconfig/examples/md2017-7-23-2017.conf
+Read codeplug from file '../files/uv380/md2017-empty.rdt'.
 Read configuration from file '../../dmrconfig/examples/md2017-7-23-2017.conf'.
 Total 479 channels, 32 zones, 30 scanlists, 22 contacts, 1 grouplists.
 Write codeplug to file 'device.img'.
@@ -8,8 +8,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t8-result1.img
 Read codeplug from file 't8-result1.img'.
 + diff -u ../../dmrconfig/examples/md2017-7-23-2017.conf t8-result1.conf
-+ dmrconfig -c ../files/md2017-empty.rdt ../../dmrconfig/examples/md2017-DualHotspot-PNW-2017-07-19.conf
-Read codeplug from file '../files/md2017-empty.rdt'.
++ dmrconfig -c ../files/uv380/md2017-empty.rdt ../../dmrconfig/examples/md2017-DualHotspot-PNW-2017-07-19.conf
+Read codeplug from file '../files/uv380/md2017-empty.rdt'.
 Read configuration from file '../../dmrconfig/examples/md2017-DualHotspot-PNW-2017-07-19.conf'.
 Total 1010 channels, 8 zones, 4 scanlists, 428 contacts, 2 grouplists.
 Write codeplug to file 'device.img'.
@@ -18,8 +18,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t8-result2.img
 Read codeplug from file 't8-result2.img'.
 + diff -u ../../dmrconfig/examples/md2017-DualHotspot-PNW-2017-07-19.conf t8-result2.conf
-+ dmrconfig -c ../files/md380-empty.rdt ../../dmrconfig/examples/md380-baynet-full-codeplug-rev1.conf
-Read codeplug from file '../files/md380-empty.rdt'.
++ dmrconfig -c ../files/md380/md380-empty.rdt ../../dmrconfig/examples/md380-baynet-full-codeplug-rev1.conf
+Read codeplug from file '../files/md380/md380-empty.rdt'.
 Read configuration from file '../../dmrconfig/examples/md380-baynet-full-codeplug-rev1.conf'.
 Total 8 channels, 3 zones, 39 scanlists, 16 contacts, 1 grouplists.
 Write codeplug to file 'device.img'.
@@ -28,8 +28,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t8-result3.img
 Read codeplug from file 't8-result3.img'.
 + diff -u ../../dmrconfig/examples/md380-baynet-full-codeplug-rev1.conf t8-result3.conf
-+ dmrconfig -c ../files/md380-empty.rdt ../../dmrconfig/examples/md380-generic-norcal-uhf-20161103b.conf
-Read codeplug from file '../files/md380-empty.rdt'.
++ dmrconfig -c ../files/md380/md380-empty.rdt ../../dmrconfig/examples/md380-generic-norcal-uhf-20161103b.conf
+Read codeplug from file '../files/md380/md380-empty.rdt'.
 Read configuration from file '../../dmrconfig/examples/md380-generic-norcal-uhf-20161103b.conf'.
 Total 932 channels, 40 zones, 40 scanlists, 505 contacts, 2 grouplists.
 Write codeplug to file 'device.img'.
@@ -38,8 +38,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t8-result4.img
 Read codeplug from file 't8-result4.img'.
 + diff -u ../../dmrconfig/examples/md380-generic-norcal-uhf-20161103b.conf t8-result4.conf
-+ dmrconfig -c ../files/md380-empty.rdt ../../dmrconfig/examples/md380-norcal-brandmeister.conf
-Read codeplug from file '../files/md380-empty.rdt'.
++ dmrconfig -c ../files/md380/md380-empty.rdt ../../dmrconfig/examples/md380-norcal-brandmeister.conf
+Read codeplug from file '../files/md380/md380-empty.rdt'.
 Read configuration from file '../../dmrconfig/examples/md380-norcal-brandmeister.conf'.
 Total 239 channels, 39 zones, 39 scanlists, 35 contacts, 2 grouplists.
 Write codeplug to file 'device.img'.
@@ -48,8 +48,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t8-result5.img
 Read codeplug from file 't8-result5.img'.
 + diff -u ../../dmrconfig/examples/md380-norcal-brandmeister.conf t8-result5.conf
-+ dmrconfig -c ../files/md-uv380-empty.rdt ../../dmrconfig/examples/md-uv380_bm_2018-08-07.conf
-Read codeplug from file '../files/md-uv380-empty.rdt'.
++ dmrconfig -c ../files/uv380/md-uv380-empty.rdt ../../dmrconfig/examples/md-uv380_bm_2018-08-07.conf
+Read codeplug from file '../files/uv380/md-uv380-empty.rdt'.
 Read configuration from file '../../dmrconfig/examples/md-uv380_bm_2018-08-07.conf'.
 Total 837 channels, 55 zones, 54 scanlists, 59 contacts, 13 grouplists.
 Write codeplug to file 'device.img'.
@@ -58,8 +58,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t8-result6.img
 Read codeplug from file 't8-result6.img'.
 + diff -u ../../dmrconfig/examples/md-uv380_bm_2018-08-07.conf t8-result6.conf
-+ dmrconfig -c ../files/md-uv380-empty.rdt ../../dmrconfig/examples/md-uv380-empty.conf
-Read codeplug from file '../files/md-uv380-empty.rdt'.
++ dmrconfig -c ../files/uv380/md-uv380-empty.rdt ../../dmrconfig/examples/md-uv380-empty.conf
+Read codeplug from file '../files/uv380/md-uv380-empty.rdt'.
 Read configuration from file '../../dmrconfig/examples/md-uv380-empty.conf'.
 Total 1 channels, 1 zones, 1 scanlists, 1 contacts, 1 grouplists.
 Write codeplug to file 'device.img'.
@@ -68,8 +68,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t8-result7.img
 Read codeplug from file 't8-result7.img'.
 + diff -u ../../dmrconfig/examples/md-uv380-empty.conf t8-result7.conf
-+ dmrconfig -c ../files/md-uv380-empty.rdt ../../dmrconfig/examples/md-uv380-factory.conf
-Read codeplug from file '../files/md-uv380-empty.rdt'.
++ dmrconfig -c ../files/uv380/md-uv380-empty.rdt ../../dmrconfig/examples/md-uv380-factory.conf
+Read codeplug from file '../files/uv380/md-uv380-empty.rdt'.
 Read configuration from file '../../dmrconfig/examples/md-uv380-factory.conf'.
 Total 10 channels, 1 zones, 1 scanlists, 1 contacts, 1 grouplists.
 Write codeplug to file 'device.img'.

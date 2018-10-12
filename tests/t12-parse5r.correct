@@ -1,5 +1,5 @@
-+ dmrconfig -c ../files/rd5r-empty.dat ../../dmrconfig/examples/rd5r-baden-wuertemburg-codeplug-v3.conf
-Read codeplug from file '../files/rd5r-empty.dat'.
++ dmrconfig -c ../files/rd5r/rd5r-empty.dat ../../dmrconfig/examples/rd5r-baden-wuertemburg-codeplug-v3.conf
+Read codeplug from file '../files/rd5r/rd5r-empty.dat'.
 Read configuration from file '../../dmrconfig/examples/rd5r-baden-wuertemburg-codeplug-v3.conf'.
 Total 141 channels, 15 zones, 14 scanlists, 105 contacts, 8 grouplists.
 Write codeplug to file 'device.img'.
@@ -8,8 +8,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t12-result1.img
 Read codeplug from file 't12-result1.img'.
 + diff -u ../../dmrconfig/examples/rd5r-baden-wuertemburg-codeplug-v3.conf t12-result1.conf
-+ dmrconfig -c ../files/rd5r-empty.dat ../../dmrconfig/examples/rd5r-bayern-codeplug-v3.conf
-Read codeplug from file '../files/rd5r-empty.dat'.
++ dmrconfig -c ../files/rd5r/rd5r-empty.dat ../../dmrconfig/examples/rd5r-bayern-codeplug-v3.conf
+Read codeplug from file '../files/rd5r/rd5r-empty.dat'.
 Read configuration from file '../../dmrconfig/examples/rd5r-bayern-codeplug-v3.conf'.
 Total 165 channels, 17 zones, 17 scanlists, 106 contacts, 8 grouplists.
 Write codeplug to file 'device.img'.
@@ -18,8 +18,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t12-result2.img
 Read codeplug from file 't12-result2.img'.
 + diff -u ../../dmrconfig/examples/rd5r-bayern-codeplug-v3.conf t12-result2.conf
-+ dmrconfig -c ../files/rd5r-empty.dat ../../dmrconfig/examples/rd5r-empty.conf
-Read codeplug from file '../files/rd5r-empty.dat'.
++ dmrconfig -c ../files/rd5r/rd5r-empty.dat ../../dmrconfig/examples/rd5r-empty.conf
+Read codeplug from file '../files/rd5r/rd5r-empty.dat'.
 Read configuration from file '../../dmrconfig/examples/rd5r-empty.conf'.
 Total 3 channels, 3 zones, 1 scanlists, 3 contacts, 1 grouplists.
 Write codeplug to file 'device.img'.
@@ -28,8 +28,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t12-result3.img
 Read codeplug from file 't12-result3.img'.
 + diff -u ../../dmrconfig/examples/rd5r-empty.conf t12-result3.conf
-+ dmrconfig -c ../files/rd5r-empty.dat ../../dmrconfig/examples/rd5r-factory.conf
-Read codeplug from file '../files/rd5r-empty.dat'.
++ dmrconfig -c ../files/rd5r/rd5r-empty.dat ../../dmrconfig/examples/rd5r-factory.conf
+Read codeplug from file '../files/rd5r/rd5r-empty.dat'.
 Read configuration from file '../../dmrconfig/examples/rd5r-factory.conf'.
 Total 16 channels, 2 zones, 0 scanlists, 5 contacts, 2 grouplists.
 Write codeplug to file 'device.img'.
@@ -38,8 +38,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t12-result4.img
 Read codeplug from file 't12-result4.img'.
 + diff -u ../../dmrconfig/examples/rd5r-factory.conf t12-result4.conf
-+ dmrconfig -c ../files/rd5r-empty.dat ../../dmrconfig/examples/rd5r-s-yorks-codeplug-v3.conf
-Read codeplug from file '../files/rd5r-empty.dat'.
++ dmrconfig -c ../files/rd5r/rd5r-empty.dat ../../dmrconfig/examples/rd5r-s-yorks-codeplug-v3.conf
+Read codeplug from file '../files/rd5r/rd5r-empty.dat'.
 Read configuration from file '../../dmrconfig/examples/rd5r-s-yorks-codeplug-v3.conf'.
 Total 44 channels, 7 zones, 7 scanlists, 40 contacts, 6 grouplists.
 Write codeplug to file 'device.img'.
@@ -48,8 +48,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t12-result5.img
 Read codeplug from file 't12-result5.img'.
 + diff -u ../../dmrconfig/examples/rd5r-s-yorks-codeplug-v3.conf t12-result5.conf
-+ dmrconfig -c ../files/rd5r-empty.dat ../../dmrconfig/examples/rd5r-v21x-Charlotte-NC.conf
-Read codeplug from file '../files/rd5r-empty.dat'.
++ dmrconfig -c ../files/rd5r/rd5r-empty.dat ../../dmrconfig/examples/rd5r-v21x-Charlotte-NC.conf
+Read codeplug from file '../files/rd5r/rd5r-empty.dat'.
 Read configuration from file '../../dmrconfig/examples/rd5r-v21x-Charlotte-NC.conf'.
 Total 72 channels, 7 zones, 2 scanlists, 14 contacts, 14 grouplists.
 Write codeplug to file 'device.img'.
@@ -58,8 +58,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t12-result6.img
 Read codeplug from file 't12-result6.img'.
 + diff -u ../../dmrconfig/examples/rd5r-v21x-Charlotte-NC.conf t12-result6.conf
-+ dmrconfig -c ../files/rd5r-empty.dat ../../dmrconfig/examples/rd5r-v21x-Ft-Launderdale-FL.conf
-Read codeplug from file '../files/rd5r-empty.dat'.
++ dmrconfig -c ../files/rd5r/rd5r-empty.dat ../../dmrconfig/examples/rd5r-v21x-Ft-Launderdale-FL.conf
+Read codeplug from file '../files/rd5r/rd5r-empty.dat'.
 Read configuration from file '../../dmrconfig/examples/rd5r-v21x-Ft-Launderdale-FL.conf'.
 Total 60 channels, 6 zones, 2 scanlists, 8 contacts, 8 grouplists.
 Write codeplug to file 'device.img'.
@@ -68,8 +68,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t12-result7.img
 Read codeplug from file 't12-result7.img'.
 + diff -u ../../dmrconfig/examples/rd5r-v21x-Ft-Launderdale-FL.conf t12-result7.conf
-+ dmrconfig -c ../files/rd5r-empty.dat ../../dmrconfig/examples/rd5r-v21x-Los-Angeles-CA.conf
-Read codeplug from file '../files/rd5r-empty.dat'.
++ dmrconfig -c ../files/rd5r/rd5r-empty.dat ../../dmrconfig/examples/rd5r-v21x-Los-Angeles-CA.conf
+Read codeplug from file '../files/rd5r/rd5r-empty.dat'.
 Read configuration from file '../../dmrconfig/examples/rd5r-v21x-Los-Angeles-CA.conf'.
 Total 56 channels, 5 zones, 5 scanlists, 28 contacts, 3 grouplists.
 Write codeplug to file 'device.img'.
@@ -78,8 +78,8 @@ Write codeplug to file 'device.img'.
 + dmrconfig t12-result8.img
 Read codeplug from file 't12-result8.img'.
 + diff -u ../../dmrconfig/examples/rd5r-v21x-Los-Angeles-CA.conf t12-result8.conf
-+ dmrconfig -c ../files/rd5r-empty.dat ../../dmrconfig/examples/rd5r-v21x-Tampa-FL.conf
-Read codeplug from file '../files/rd5r-empty.dat'.
++ dmrconfig -c ../files/rd5r/rd5r-empty.dat ../../dmrconfig/examples/rd5r-v21x-Tampa-FL.conf
+Read codeplug from file '../files/rd5r/rd5r-empty.dat'.
 Read configuration from file '../../dmrconfig/examples/rd5r-v21x-Tampa-FL.conf'.
 Total 43 channels, 6 zones, 1 scanlists, 6 contacts, 6 grouplists.
 Write codeplug to file 'device.img'.
