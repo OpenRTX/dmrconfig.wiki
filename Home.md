@@ -7,7 +7,7 @@ Supported radios:
  * [TYT MD-UV380](http://www.tyt888.com/?mod=product_show&id=127)
  * [TYT MD-UV390](http://www.tyt888.com/?mod=product_show&id=129), [Retevis RT3S](https://www.retevis.com/rt3s-gps-dual-band-uhf-vhf-dmr-digital-radio)
  * [TYT MD-9600](http://www.tyt888.com/?mod=product_show&id=108) 
- * [Baofeng RD-5R](https://www.radioddity.com/products/radioddity-x-baofeng-rd-5r-dmr-ham-amateur-two-way-radio)
+ * [Baofeng RD-5R](https://www.radioddity.com/products/radioddity-x-baofeng-rd-5r-dmr-ham-amateur-two-way-radio) (not DM-5R!)
  * [Radioddity GD-77](https://www.radioddity.com/collections/digital-radioddity-gd-77/products/radioddity-gd-77-dmr-two-way-radio)
  * [Zastone D900](http://www.zastone.com/product/showproduct.php?id=149&lang=en)
  * [Zastone DP880](http://www.zastone.com/product/showproduct.php?id=152&lang=en) 
