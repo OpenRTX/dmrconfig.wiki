@@ -11,13 +11,14 @@ TESTS   = t1-id \
           t11-uv380 \
           t12-parse5r \
           t13-gd77 \
-          t14-parse77
+          t14-parse77 \
+          t15-d868uv
 
 all:
 
 tests:
 	for t in $(TESTS); do \
-            echo -n "$$t - "; \
+            printf "$$t - "; \
 	    ./$$t.sh 2> $$t.stderr > /dev/null; \
 	    if diff -q $$t.correct $$t.stderr; \
             then echo "test PASS"; \
