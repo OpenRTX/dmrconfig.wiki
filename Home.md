@@ -3,15 +3,15 @@ DMRconfig is a command line utility for programming digital radios. It runs unde
 Supported radios:
 
  * [TYT MD-380](http://www.tyt888.com/?mod=product_show&id=78), [Retevis RT3](http://www.retevis.com/dmr-radio-rt3-uhf-1000ch-digital-two-way-radio-walkie-talkie), [RT8](http://www.retevis.com/ip67-waterproof-dustproof-dmr-gps-digital-radio)
- * [TYT MD-2017](http://www.tyt888.com/?mod=product_show&id=110), [Retevis RT82](http://www.retevis.com/rt82-144-430mhz-dmr-dual-band-radio) 
+ * [TYT MD-2017](http://www.tyt888.com/?mod=product_show&id=110), [Retevis RT82](http://www.retevis.com/rt82-144-430mhz-dmr-dual-band-radio)
  * [TYT MD-UV380](http://www.tyt888.com/?mod=product_show&id=127)
  * [TYT MD-UV390](http://www.tyt888.com/?mod=product_show&id=129), [Retevis RT3S](https://www.retevis.com/rt3s-gps-dual-band-uhf-vhf-dmr-digital-radio)
- * [TYT MD-9600](http://www.tyt888.com/?mod=product_show&id=108) 
- * [Baofeng RD-5R](https://www.radioddity.com/products/radioddity-x-baofeng-rd-5r-dmr-ham-amateur-two-way-radio) (not DM-5R!)
+ * [TYT MD-9600](http://www.tyt888.com/?mod=product_show&id=108)
+ * [Baofeng RD-5R](https://www.radioddity.com/products/radioddity-x-baofeng-rd-5r-dmr-ham-amateur-two-way-radio), TD-5R (not DM-5R!)
  * [Radioddity GD-77](https://www.radioddity.com/collections/digital-radioddity-gd-77/products/radioddity-gd-77-dmr-two-way-radio)
  * [Zastone D900](http://www.zastone.com/product/showproduct.php?id=149&lang=en)
- * [Zastone DP880](http://www.zastone.com/product/showproduct.php?id=152&lang=en) 
- * [Radtel RT-27D](http://www.miklor.com/COM/Review_RT27D.php) 
+ * [Zastone DP880](http://www.zastone.com/product/showproduct.php?id=152&lang=en)
+ * [Radtel RT-27D](http://www.miklor.com/COM/Review_RT27D.php)
 
 ## Releases
 Release package contains binaries for Windows, Linux and Mac OS.
@@ -60,7 +60,7 @@ with the following contents:
     # TYT MD-UV380
     SUBSYSTEM=="usb", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="df11", MODE="666"
 
-    # Baofeng RD-5R
+    # Baofeng RD-5R, TD-5R
     SUBSYSTEM=="usb", ATTRS{idVendor}=="15a2", ATTRS{idProduct}=="0073", MODE="666"
 
 To activate it, run:
