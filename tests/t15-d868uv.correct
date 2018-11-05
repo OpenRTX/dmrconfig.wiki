@@ -1,7 +1,7 @@
-+ dmrconfig -c ../files/gd77/gd77-empty.dat t13-gd77.conf
-Read codeplug from file '../files/gd77/gd77-empty.dat'.
-Read configuration from file 't13-gd77.conf'.
-Total 1 channels, 1 zones, 1 scanlists, 1 contacts, 1 grouplists.
++ dmrconfig -c ../files/d868uv/d868uv-empty.img t15-d868uv.conf
+Read codeplug from file '../files/d868uv/d868uv-empty.img'.
+Read configuration from file 't15-d868uv.conf'.
+Total 8 channels, 1 zones, 1 scanlists, 1 contacts, 1 grouplists.
 Write codeplug to file 'device.img'.
-+ mv device.img t13-result.img
-+ hd t13-result.img
++ mv device.img t15-result.img
++ hd t15-result.img

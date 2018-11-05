@@ -1,0 +1,30 @@
++ dmrconfig -c ../files/d868uv/d868uv-empty.img ../../dmrconfig/examples/d868uv-rmham-2018-10-20.conf
+Read codeplug from file '../files/d868uv/d868uv-empty.img'.
+Read configuration from file '../../dmrconfig/examples/d868uv-rmham-2018-10-20.conf'.
+Total 194 channels, 18 zones, 8 scanlists, 25 contacts, 19 grouplists.
+Write codeplug to file 'device.img'.
++ mv device.img t16-result1.img
++ hd t16-result1.img
++ dmrconfig t16-result1.img
+Read codeplug from file 't16-result1.img'.
++ diff -u ../../dmrconfig/examples/d868uv-rmham-2018-10-20.conf t16-result1.conf
++ dmrconfig -c ../files/d868uv/d868uv-empty.img ../../dmrconfig/examples/d868uv-empty.conf
+Read codeplug from file '../files/d868uv/d868uv-empty.img'.
+Read configuration from file '../../dmrconfig/examples/d868uv-empty.conf'.
+Total 8 channels, 1 zones, 1 scanlists, 1 contacts, 1 grouplists.
+Write codeplug to file 'device.img'.
++ mv device.img t16-result2.img
++ hd t16-result2.img
++ dmrconfig t16-result2.img
+Read codeplug from file 't16-result2.img'.
++ diff -u ../../dmrconfig/examples/d868uv-empty.conf t16-result2.conf
++ dmrconfig -c ../files/d868uv/d868uv-empty.img ../../dmrconfig/examples/d868uv-norcal-ka7qqv-2017-11-04.conf
+Read codeplug from file '../files/d868uv/d868uv-empty.img'.
+Read configuration from file '../../dmrconfig/examples/d868uv-norcal-ka7qqv-2017-11-04.conf'.
+Total 1641 channels, 65 zones, 0 scanlists, 171 contacts, 4 grouplists.
+Write codeplug to file 'device.img'.
++ mv device.img t16-result3.img
++ hd t16-result3.img
++ dmrconfig t16-result3.img
+Read codeplug from file 't16-result3.img'.
++ diff -u ../../dmrconfig/examples/d868uv-norcal-ka7qqv-2017-11-04.conf t16-result3.conf
