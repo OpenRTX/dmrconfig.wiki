@@ -1,0 +1,20 @@
++ dmrconfig -c ../files/d868uv/dmr6x2-factory.img ../../dmrconfig/examples/dmr6x2-rmham-2018-10-20.conf
+Read codeplug from file '../files/d868uv/dmr6x2-factory.img'.
+Read configuration from file '../../dmrconfig/examples/dmr6x2-rmham-2018-10-20.conf'.
+Total 194 channels, 18 zones, 8 scanlists, 25 contacts, 19 grouplists.
+Write codeplug to file 'device.img'.
++ mv device.img t17-result1.img
++ hd t17-result1.img
++ dmrconfig t17-result1.img
+Read codeplug from file 't17-result1.img'.
++ diff -u ../../dmrconfig/examples/dmr6x2-rmham-2018-10-20.conf t17-result1.conf
++ dmrconfig -c ../files/d868uv/dmr6x2-factory.img ../../dmrconfig/examples/dmr6x2-factory.conf
+Read codeplug from file '../files/d868uv/dmr6x2-factory.img'.
+Read configuration from file '../../dmrconfig/examples/dmr6x2-factory.conf'.
+Total 8 channels, 1 zones, 1 scanlists, 1 contacts, 1 grouplists.
+Write codeplug to file 'device.img'.
++ mv device.img t17-result2.img
++ hd t17-result2.img
++ dmrconfig t17-result2.img
+Read codeplug from file 't17-result2.img'.
++ diff -u ../../dmrconfig/examples/dmr6x2-factory.conf t17-result2.conf

@@ -13,7 +13,8 @@ TESTS   = t1-id \
           t13-gd77 \
           t14-parse77 \
           t15-d868uv \
-          t16-parse868uv
+          t16-parse868uv \
+          t17-parse6x2
 
 all:
 
