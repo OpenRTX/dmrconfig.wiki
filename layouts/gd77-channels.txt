@@ -1,0 +1,131 @@
+            Mode = Digital
+            Rx Freq = 144.02500 MHz
+            Squelch = Normal
+            Tx Freq = 144.02500 MHz
+            Power Level = High
+            TOT = Infinity
+            (TOT Rekey Delay = 5)
+            Vox = Off
+            Admit Criteria = Always
+            Scan List = Scanlist 1
+            Auto Scan = Off
+            Lone Work = Off
+            Allow Talkaround = Off
+            RxOnly = Off
+    Digital:
+            Privacy = Off
+            (Privacy Group = 53473c39)
+            RX Group List = GroupList1
+            Color Code = 0
+            Emergency System = System1
+            Contact = Contact1
+            Repeater Slot = 1
+            Private Call Confirmed = Off
+            Data Call Confirmed = Off
+            Emergency Alarm Ack = Off
+            Dual Capacity Direct Mode = Off
+    Analog:
+            (Bandwidth = 25kHz)
+            (STE = Frequency)
+            (Non STE = None)
+            (Rx Tone = None)
+            (Rx Signaling = Off)
+            (PL for Data = Off)
+            (Tx Tone = None)
+            (Tx Signaling System = Off)
+            (PTTID Type = None)
+            (ARTS = Disable)
+
+24-25-26-27-28-29-30-31-32-33-34-35-36-37-38-39-40-41-42-43-44-45-46-47-48-49-50-51-52-53-54-55
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 81 00 00 00 00 Channel1:   Mode = Digital
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 00 00 01 01 00 00 00 00 81 00 00 00 00 Channel2:   RX Group List = None
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 0f 01 0f 01 01 00 00 00 00 81 00 00 00 00 Channel3:   Color Code = 15
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 01 01 01 01 01 00 00 00 00 81 00 00 00 00 Channel4:   Color Code = 1
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 00 01 00 00 00 00 81 00 00 00 00 Channel5:   Emergency System = None
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 00 00 00 00 00 81 00 00 00 00 Channel6:   Contact = None
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 40 00 81 00 00 00 00 Channel7:   Repeater Slot = 2
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 01 00 81 00 00 00 00 Channel8:   Private Call Confirmed = On
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 01 81 00 00 00 00 Channel9:   Dual Capacity Direct Mode = On
+
+01 00 00 21 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 81 00 00 00 00 Channel10:  TOT = 495s
+
+01 00 00 00 05 01 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 81 00 00 00 00 Channel11:  Admit Criteria = Channel Free
+
+01 00 00 00 05 02 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 81 00 00 00 00 Channel12:  Admit Criteria = Color Code
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 10 00 81 00 00 00 00 Channel13:  Privacy = On
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 00 00 01 00 01 01 00 00 10 00 81 00 00 00 00 Channel14:  Privacy Group = None
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 80 00 00 81 00 00 00 00 Channel15:  Data Call Confirmed = On
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 40 00 00 81 00 00 00 00 Channel16:  Emergency Alarm Ack = On
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 81 00 00 00 00 Channel17:
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 81 00 00 00 00 Channel18:
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 81 00 00 00 00 Channel19:
+
+01 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 81 00 00 00 00 Channel20:
+---------------------------------------------
+    Analog:
+            Bandwidth = 12.5kHz
+            STE = Frequency
+            Non STE = None
+            Rx Tone = None
+            Rx Signaling System = Off
+            PL for Data = Off
+            Tx Tone = None
+            Tx Signaling System = Off
+            PTTID Type = None
+            ARTS = Disable
+
+
+24-25-26-27-28-29-30-31-32-33-34-35-36-37-38-39-40-41-42-43-44-45-46-47-48-49-50-51-52-53-54-55
+00 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 81 00 00 00 00 Channel21:  Mode = Analog
+
+00 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 83 00 00 00 00 Channel22:  Bandwidth = 25kHz
+                                                                                  ^
+00 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 80 00 00 00 00 Channel23:  Squelch Level = Tight
+                                                                                  ^
+00 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 01 00 00 00 00 Channel24:  Power Level = Low
+
+00 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 c1 00 00 00 00 Channel25:  Vox = On
+
+00 00 00 00 05 00 50 00 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 81 00 00 00 00 Channel26:  Scan List = None
+
+00 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 89 00 00 00 00 Channel27:  Allow Talkaround = On
+
+00 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 85 00 00 00 00 Channel28:  RxOnly = On
+
+00 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 a1 00 00 00 00 Channel29:  Auto Scan = On
+
+00 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 20 81 00 00 00 00 Channel30:  Non STE = Frequency
+
+00 00 00 00 05 00 50 01 70 06 ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 81 00 00 00 00 Channel31:  Rx Tone = 67.0
+
+00 00 00 00 05 00 50 01 17 80 ff ff 00 00 00 00 16 01 00 01 00 01 01 00 00 00 00 81 00 00 00 00 Channel32:  Rx Tone = D017N
+
+00 00 00 00 05 00 50 01 54 c7 ff ff 00 00 00 00 16 01 00 00 00 01 01 00 00 00 00 81 00 00 00 00 Channel33:  Rx Tone = D754I
+
+00 00 00 00 05 00 50 01 ff ff ff ff 00 00 00 01 16 01 00 00 00 01 01 00 00 00 00 81 00 00 00 00 Channel34:  Rx Signaling = DTMF
+
+00 00 00 00 05 00 50 01 ff ff 70 06 00 00 00 00 16 01 00 00 00 01 01 00 00 00 00 81 00 00 00 00 Channel35:  Tx Tone = 67.0
+
+00 00 00 00 05 00 50 01 ff ff ff ff 00 01 00 00 16 01 00 00 00 01 01 00 00 00 00 81 00 00 00 00 Channel36:  Tx Signaling System = DTMF
+
+00 00 00 00 05 00 50 01 ff ff ff ff 00 01 00 00 16 01 00 00 00 01 01 00 00 00 04 81 00 00 00 00 Channel37:  PTTID Type = Only Front
+
+00 00 00 00 05 00 50 01 ff ff ff ff 00 01 00 00 16 01 00 00 00 01 01 00 00 00 08 81 00 00 00 00 Channel38:  PTTID Type = Only Post
+
+00 00 00 00 05 00 50 01 ff ff ff ff 00 01 00 00 16 01 00 00 00 01 01 00 00 00 0c 81 00 00 00 00 Channel39:  PTTID Type = Front and Post
+---------------------------------------------
