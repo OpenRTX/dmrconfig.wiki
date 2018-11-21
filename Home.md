@@ -7,6 +7,7 @@ Supported radios:
  * [TYT MD-UV380](http://www.tyt888.com/?mod=product_show&id=127)
  * [TYT MD-UV390](http://www.tyt888.com/?mod=product_show&id=129), [Retevis RT3S](https://www.retevis.com/rt3s-gps-dual-band-uhf-vhf-dmr-digital-radio)
  * [TYT MD-9600](http://www.tyt888.com/?mod=product_show&id=108)
+ * [Baofeng DM-1701](https://baofengradio.ca/products/baofeng-dm-1701-premium-digital-dmr-tier-2-ii-dual-band-vhf-uhf-amateur-ham-radio), [Retevis RT84](https://www.retevis.com/rt84)
  * [Baofeng RD-5R](https://www.radioddity.com/products/radioddity-x-baofeng-rd-5r-dmr-ham-amateur-two-way-radio), TD-5R (not DM-5R!)
  * [Radioddity GD-77](https://www.radioddity.com/collections/digital-radioddity-gd-77/products/radioddity-gd-77-dmr-two-way-radio)
  * [Anytone AT-D868UV](http://www.miklor.com/COM/Review_D868.php)
