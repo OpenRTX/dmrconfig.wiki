@@ -67,6 +67,9 @@ with the following contents:
     # Baofeng RD-5R, TD-5R
     SUBSYSTEM=="usb", ATTRS{idVendor}=="15a2", ATTRS{idProduct}=="0073", MODE="666"
 
+    # Anytone AT-D868UV: ignore this device in Modem Manager
+    ATTRS{idVendor}=="28e9" ATTRS{idProduct}=="018a", ENV{ID_MM_DEVICE_IGNORE}="1"
+
 To activate it, run:
 
     sudo udevadm control --reload-rules
