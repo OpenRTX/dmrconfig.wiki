@@ -19,6 +19,7 @@ Supported radios:
 ## Releases
 Release package contains binaries for Windows, Linux and Mac OS.
 
+ * [Release 1.0](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-1.0.zip): Added support for Anytone AT-D868UV, BTECH DMR-6x2 and Baofeng DM-1701. Fixed wrong squelch level for GD-77.
  * [Release 0.9](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.9.zip): Added support for Radioddity GD-77.
  * [Release 0.8](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.8.zip): Added support for Baofeng RD-5R.
 
@@ -90,6 +91,8 @@ Three additional functions:
 
  * [rd5r-south-bay-area.conf](https://github.com/sergev/dmrconfig/blob/master/examples/rd5r-south-bay-area.conf), [uv380-south-bay-area.conf](https://github.com/sergev/dmrconfig/blob/master/examples/uv380-south-bay-area.conf) - configurations for San Francisco Bay Area by KK6ABQ.
  * [gd77-ver311-W5NOR-Oklahoma.conf](https://github.com/sergev/dmrconfig/blob/master/examples/gd77-ver311-W5NOR-Oklahoma.conf) - configuration for Oklahoma [by W5NOR](https://w5nor.org/codeplugs/).
+ * [d868uv-norcal-ka7qqv-2017-11-04.conf](https://github.com/sergev/dmrconfig/blob/master/examples/d868uv-norcal-ka7qqv-2017-11-04.conf) - configuration for Northern California [NorCal BrandMeister Network](https://norcal-brandmeister.org/network/code-plugs/) by KA7QQV.
+ * [d868uv-rmham-2018-10-20.conf](https://github.com/sergev/dmrconfig/blob/master/examples/d868uv-rmham-2018-10-20.conf), [dmr6x2-rmham-2018-10-20.conf](https://github.com/sergev/dmrconfig/blob/master/examples/dmr6x2-rmham-2018-10-20.conf) - configurations for Colorado [RMHam](https://www.rmham.org/wordpress/sample-codeplugs/) by K0NGA.
  * [md380-norcal-brandmeister.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md380-norcal-brandmeister.conf) - configuration for Northern California [NorCal BrandMeister Network](https://norcal-brandmeister.org/network/code-plugs/) by W6AWD.
  * [md380-generic-norcal-uhf-20161103b.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md380-generic-norcal-uhf-20161103b.conf) - another [NorCal](https://norcal-brandmeister.org/network/code-plugs/) configuration by AE6TT.
  * [md380-baynet-full-codeplug-rev1.conf](https://github.com/sergev/dmrconfig/blob/master/examples/md380-baynet-full-codeplug-rev1.conf) - [Bay-Net](http://www.bay-net.org/ww6bay_dmr.html) configuration.
