@@ -3,6 +3,7 @@ DMRconfig is a command line utility for programming digital radios. It runs unde
 Supported radios:
 
  * [TYT MD-380](http://www.tyt888.com/?mod=product_show&id=78), [Retevis RT3](http://www.retevis.com/dmr-radio-rt3-uhf-1000ch-digital-two-way-radio-walkie-talkie), [RT8](http://www.retevis.com/ip67-waterproof-dustproof-dmr-gps-digital-radio)
+ * [TYT MD-390](http://www.tyt888.com/?mod=product_show&id=77)
  * [TYT MD-2017](http://www.tyt888.com/?mod=product_show&id=110), [Retevis RT82](http://www.retevis.com/rt82-144-430mhz-dmr-dual-band-radio)
  * [TYT MD-UV380](http://www.tyt888.com/?mod=product_show&id=127)
  * [TYT MD-UV390](http://www.tyt888.com/?mod=product_show&id=129), [Retevis RT3S](https://www.retevis.com/rt3s-gps-dual-band-uhf-vhf-dmr-digital-radio)
