@@ -12,6 +12,7 @@ Supported radios:
  * [Baofeng RD-5R](https://www.radioddity.com/products/radioddity-x-baofeng-rd-5r-dmr-ham-amateur-two-way-radio), TD-5R (not DM-5R!)
  * [Radioddity GD-77](https://www.radioddity.com/collections/digital-radioddity-gd-77/products/radioddity-gd-77-dmr-two-way-radio)
  * [Anytone AT-D868UV](http://www.miklor.com/COM/Review_D868.php)
+ * [Anytone AT-D878UV](https://radioaficion.com/news/anytone-at-d878uv/)
  * [BTECH DMR-6x2](https://baofengtech.com/dmr-6x2)
  * [Zastone D900](http://www.zastone.com/product/showproduct.php?id=149&lang=en)
  * [Zastone DP880](http://www.zastone.com/product/showproduct.php?id=152&lang=en)
