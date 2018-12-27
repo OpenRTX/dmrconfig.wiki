@@ -21,6 +21,7 @@ Supported radios:
 ## Releases
 Release package contains binaries for Windows, Linux and Mac OS.
 
+ * [Release 1.1](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-1.1.zip): Added support for Anytone AT-D878UV and TYT MD-390.
  * [Release 1.0](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-1.0.zip): Added support for Anytone AT-D868UV, BTECH DMR-6x2 and Baofeng DM-1701. Fixed wrong squelch level for GD-77.
  * [Release 0.9](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.9.zip): Added support for Radioddity GD-77.
  * [Release 0.8](https://raw.githubusercontent.com/wiki/sergev/dmrconfig/releases/dmrconfig-0.8.zip): Added support for Baofeng RD-5R.
