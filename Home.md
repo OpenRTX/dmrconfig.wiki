@@ -91,7 +91,7 @@ Three additional functions:
 
  * [Howto-Extract-Configuration](Howto-Extract-Configuration): decompile a binary codeplug into a text script.
  * [Howto-Configure-Codeplug](Howto-Configure-Codeplug): apply a text script to a binary codeplug file.
- * [Howto-Update-Callsign-Database](Howto-Update-CSV): update the radio's database of ham callsigns from a CSV file.
+ * [Howto-Update-Callsign-Database](Howto-Update-Callsign-Database): update the radio's database of ham callsigns from a CSV file.
 
 ## Configuration Examples
 
