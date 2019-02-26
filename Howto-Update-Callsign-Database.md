@@ -1,6 +1,6 @@
-# Update contacts
+# Update Callsign Database
 
-Radios MD-2017 and MD-UV380 are able to store a full database of DMR IDs and callsigns.
+Radios AT-D868UV, AT-D878UV, MD-2017 and MD-UV380 are able to store a full database of DMR IDs and callsigns.
 A firmware of your radio should be [upgraded](https://www.buytwowayradios.com/blog/2017/07/how_to_update_the_tyt_md-2017_to_store_100000_contacts.html)
 to enable this feature.
 
