@@ -6,7 +6,7 @@ to enable this feature.
 
 Full list of contacts can be obtained from [RadioId.net](https://www.radioid.net/) website as a text file in CSV format. For example:
 ```
-$ wget https://www.radioid.net/static/users.csv
+$ wget http://ham-digital.org/status/users.csv
 ```
 
 With dmrconfig, the CSV file can be uploaded to the radio with the following command:
