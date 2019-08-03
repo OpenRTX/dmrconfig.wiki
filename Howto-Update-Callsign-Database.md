@@ -11,7 +11,7 @@ $ wget https://www.radioid.net/static/user.csv
 
 With dmrconfig, the CSV file can be uploaded to the radio with the following command:
 ```
-$ dmrconfig -u users.csv 
+$ dmrconfig -u user.csv 
 Connect to TYT MD-UV380.
 Read file 'users.csv'.
 Total 109122 contacts.
